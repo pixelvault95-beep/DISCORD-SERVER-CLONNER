@@ -30,6 +30,13 @@ The **NOX Discord Server Cloner** is a powerful utility designed for Discord adm
 
 ---
 
+## Links & Contact
+
+- **Discord Server:** [Join NOX Community](https://discord.com/invite/9fy3r9cjV7)
+- **Creator Profile / Links:** [vantrexfx on cvfy.dev](https://cvfy.dev/u/vantrexfx)
+
+---
+
 ## Disclaimer
 
 > The bot requires **Administrator** permissions on both servers to accurately replicate roles, channels, and permission settings. Use this tool responsibly for legitimate server backups and templates in accordance with Discord's Terms of Service.
